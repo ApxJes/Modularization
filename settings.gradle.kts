@@ -21,9 +21,10 @@ dependencyResolutionManagement {
 
 rootProject.name = "Modularization_Project"
 include(":app")
-include(":core:domain")
-include(":core:data")
-include(":core:common")
 include(":features:home")
 include(":features:details")
 include(":features:favorite")
+include(":common:share")
+include(":core")
+include(":common:utils")
+include(":core:network")
