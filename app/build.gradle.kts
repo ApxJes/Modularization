@@ -44,6 +44,7 @@ android {
 dependencies {
 
     implementation(project(":features:home"))
+    implementation(project(":features:details"))
     implementation(project(":core:network"))
     implementation(project(":common:share"))
 

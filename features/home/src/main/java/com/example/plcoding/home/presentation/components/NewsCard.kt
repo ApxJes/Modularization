@@ -33,13 +33,14 @@ fun NewsCard(
     image: String,
     title: String,
     description: String,
-    publishedDate: String
+    publishedDate: String,
+    onClick: () -> Unit
 ) {
     Card(
         modifier = modifier
             .fillMaxWidth()
             .height(130.dp),
-        onClick = {  },
+        onClick = { onClick() },
         shape = RoundedCornerShape(14.dp),
         elevation = CardDefaults.cardElevation(4.dp),
         colors = CardDefaults.cardColors(containerColor = Color.White)

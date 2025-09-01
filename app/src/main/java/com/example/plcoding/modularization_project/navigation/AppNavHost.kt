@@ -8,6 +8,7 @@ import androidx.compose.ui.Modifier
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
+import com.example.plcoding.details.presentation.navigation.detailsNavGraph
 import com.example.plcoding.home.presentation.components.BreakingNews
 import com.example.plcoding.home.presentation.navigation.homeNavGraph
 import com.example.plcoding.share.navigation.BottomNavScreen
@@ -35,7 +36,8 @@ fun AppNavHost() {
                 navController = navController,
                 startDestination = BottomNavScreen.Home.route
             ) {
-                homeNavGraph()
+                homeNavGraph(navController = navController)
+                detailsNavGraph(navController = navController)
             }
         }
     }

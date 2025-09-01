@@ -1,5 +1,6 @@
 package com.example.plcoding.home.presentation.components
 
+import android.net.Uri
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.PaddingValues
@@ -17,14 +18,19 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
+import androidx.navigation.NavController
 import androidx.paging.LoadState
 import androidx.paging.compose.collectAsLazyPagingItems
 import com.example.plcoding.home.presentation.viewModel.BreakingNewsViewModel
+import com.example.plcoding.share.navigation.NavRoute
+import kotlinx.serialization.encodeToString
+import kotlinx.serialization.json.Json
 
 @Composable
 fun BreakingNews(
     modifier: Modifier = Modifier,
-    viewModel: BreakingNewsViewModel = hiltViewModel()
+    viewModel: BreakingNewsViewModel = hiltViewModel(),
+    navController: NavController
 ) {
     val state = viewModel.state.collectAsLazyPagingItems()
 
@@ -50,7 +56,11 @@ fun BreakingNews(
                         title = it.title,
                         description = it.description,
                         publishedDate = it.publishedDate,
-                        image = it.image
+                        image = it.image,
+                        onClick = {
+                            val json = Uri.encode(Json.encodeToString(it))
+                            navController.navigate("${NavRoute.DETAILS_ROUTE}/$json")
+                        }
                     ) }
                 }
 
