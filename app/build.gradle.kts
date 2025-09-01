@@ -45,6 +45,7 @@ dependencies {
 
     implementation(project(":features:home"))
     implementation(project(":core:network"))
+    implementation(project(":common:share"))
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)

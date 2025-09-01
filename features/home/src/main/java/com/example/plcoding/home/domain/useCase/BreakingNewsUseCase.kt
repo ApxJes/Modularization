@@ -2,7 +2,7 @@ package com.example.plcoding.home.domain.useCase
 
 import androidx.paging.PagingData
 import com.example.plcoding.home.domain.repository.BreakingNewsRepository
-import com.example.plcoding.share.Article
+import com.example.plcoding.share.model.Article
 import kotlinx.coroutines.flow.Flow
 import javax.inject.Inject
 

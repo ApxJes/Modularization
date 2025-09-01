@@ -4,7 +4,7 @@ import androidx.paging.PagingSource
 import androidx.paging.PagingState
 import com.example.plcoding.home.data.mapper.toArticle
 import com.example.plcoding.home.data.model.BreakingNewsApiService
-import com.example.plcoding.share.Article
+import com.example.plcoding.share.model.Article
 
 class BreakingNewsPagingSource(
     private val api: BreakingNewsApiService

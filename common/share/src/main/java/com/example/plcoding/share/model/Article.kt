@@ -1,4 +1,4 @@
-package com.example.plcoding.share
+package com.example.plcoding.share.model
 
 data class Article(
     val url: String,

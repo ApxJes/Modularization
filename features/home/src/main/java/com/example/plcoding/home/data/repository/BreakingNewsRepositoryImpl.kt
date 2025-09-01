@@ -5,7 +5,7 @@ import androidx.paging.PagingConfig
 import com.example.plcoding.home.data.model.BreakingNewsApiService
 import com.example.plcoding.home.data.pagingSource.BreakingNewsPagingSource
 import com.example.plcoding.home.domain.repository.BreakingNewsRepository
-import com.example.plcoding.share.Article
+import com.example.plcoding.share.model.Article
 import javax.inject.Inject
 
 class BreakingNewsRepositoryImpl @Inject constructor(
